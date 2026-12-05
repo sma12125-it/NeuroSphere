@@ -1,0 +1,168 @@
+<resources>
+    <string name="app_name">NeuroSphere</string>
+
+    <!-- Top HUD -->
+    <string name="hud_active_form">ACTIVE FORM</string>
+    <string name="hud_particles_unit">%1$d PTS</string>
+    <string name="hud_fps_unit">%1$d FPS</string>
+    <string name="hud_hide_ui">Hide interface</string>
+    <string name="hud_show_ui">Show interface</string>
+    <string name="hud_reset_view">Reset camera and restore brain</string>
+    <string name="hud_disperse">Disperse particle field</string>
+
+    <!-- Bottom Navigation / Action Bar -->
+    <string name="action_chat">AI Chat</string>
+    <string name="action_live_voice">Live AI</string>
+    <string name="action_create_3d">Create 3D</string>
+    <string name="action_library">Library</string>
+    <string name="action_shapes">Shapes</string>
+    <string name="action_touch">Touch</string>
+    <string name="action_audio">Audio</string>
+    <string name="action_voice">Voice</string>
+    <string name="action_text">Text</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- Shapes -->
+    <string name="shapes_sheet_title">Morph Target Geometry</string>
+    <string name="shapes_sheet_subtitle">Select a 3D point-cloud attractor for particle convergence</string>
+    <string name="shape_brain">Brain</string>
+    <string name="shape_brain_desc">Dual-hemisphere cortex with gyri folds, brainstem, and cerebellum</string>
+    <string name="shape_sphere">Sphere</string>
+    <string name="shape_sphere_desc">Fibonacci lattice geodesic energy sphere</string>
+    <string name="shape_torus">Torus</string>
+    <string name="shape_torus_desc">Harmonic toroidal magnetic field ring</string>
+    <string name="shape_dna">DNA Helix</string>
+    <string name="shape_dna_desc">Double-helix nucleotide strand with base-pair bridges</string>
+    <string name="shape_face">Human Face</string>
+    <string name="shape_face_desc">Sculpted 3D facial topography and cranial contour</string>
+    <string name="shape_spiral">Spiral</string>
+    <string name="shape_spiral_desc">Logarithmic multi-arm vortex nebula</string>
+    <string name="shape_text">3D Text</string>
+    <string name="shape_text_desc">Extruded volumetric glyph matrix</string>
+    <string name="shape_galaxy">Galaxy</string>
+    <string name="shape_galaxy_desc">Chaotic barred spiral starfield cluster</string>
+
+    <!-- Touch Modes -->
+    <string name="touch_mode_title">Touch Field Polarity</string>
+    <string name="touch_mode_repel">Repel</string>
+    <string name="touch_mode_attract">Attract</string>
+    <string name="touch_mode_vortex">Vortex</string>
+    <string name="touch_gesture_hint">Drag to interact • 2-finger rotate • Pinch zoom • Double-tap brain</string>
+
+    <!-- Custom 3D Text -->
+    <string name="text_panel_title">Volumetric 3D Text</string>
+    <string name="text_input_label">Enter text to synthesize</string>
+    <string name="text_input_placeholder">NEURO</string>
+    <string name="text_apply">Synthesize</string>
+    <string name="text_cancel">Cancel</string>
+    <string name="text_rtl_note">Auto-centered &amp; scaled • BiDi/RTL layout ready</string>
+
+    <!-- Audio Reactivity -->
+    <string name="audio_active_label">Audio Field Live</string>
+    <string name="audio_low_band">LOW</string>
+    <string name="audio_mid_band">MID</string>
+    <string name="audio_high_band">HIGH</string>
+    <string name="audio_permission_rationale">Microphone access is needed for real-time on-device audio spectrum reactivity. No audio is ever recorded or uploaded.</string>
+    <string name="audio_permission_denied">Microphone permission denied. Enable it in system settings to use audio reactivity.</string>
+
+    <!-- Voice Commands -->
+    <string name="voice_listening">Listening for command…</string>
+    <string name="voice_ready">Say \"Show brain\", \"Create DNA\", \"Show text\", or \"Disperse\"</string>
+    <string name="voice_unavailable">On-device speech recognition is unavailable on this device.</string>
+    <string name="voice_recognized">Command: %1$s</string>
+    <string name="voice_unrecognized">Heard \"%1$s\" — try \"Show sphere\" or \"Create DNA\"</string>
+    <string name="voice_permission_denied">Microphone permission is required for voice commands.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Engine &amp; Simulation</string>
+    <string name="settings_quality_preset">Performance Profile</string>
+    <string name="preset_low">LOW</string>
+    <string name="preset_balanced">BALANCED</string>
+    <string name="preset_high">HIGH</string>
+    <string name="preset_ultra">ULTRA</string>
+    <string name="preset_low_desc">Battery &amp; entry-level devices (~16,000 particles)</string>
+    <string name="preset_balanced_desc">Recommended 60 FPS high-detail balance (~45,000 particles)</string>
+    <string name="preset_high_desc">Ultra-dense neural cloud &amp; mesh (~96,000 particles)</string>
+    <string name="preset_ultra_desc">Flagship maximum GPU particle sculpture (~160,000 particles)</string>
+    <string name="settings_particle_density">Particle Density</string>
+    <string name="settings_particle_size">Particle Size</string>
+    <string name="settings_animation_speed">Animation Speed</string>
+    <string name="settings_glow_intensity">Glow Intensity</string>
+    <string name="settings_interaction_sensitivity">Touch Sensitivity</string>
+    <string name="settings_audio_sensitivity">Audio Sensitivity</string>
+    <string name="settings_connection_lines">Synaptic Connection Lines</string>
+    <string name="settings_connection_density">Connection Density</string>
+    <string name="settings_connection_distance">Connection Distance</string>
+    <string name="settings_connection_brightness">Connection Brightness</string>
+    <string name="settings_connection_animated">Animated Synaptic Pulses</string>
+    <string name="settings_neural_speech_waves">Living Avatar Neural Speech Waves</string>
+    <string name="settings_background_theme">Environment Theme</string>
+    <string name="settings_auto_rotation">Auto Rotation &amp; Levitation</string>
+    <string name="settings_adaptive_fps">Adaptive Frame-Rate Scaling</string>
+    <string name="settings_reset_defaults">Reset Defaults</string>
+    <string name="settings_close">Done</string>
+
+    <!-- Immersive Mode -->
+    <string name="immersive_tap_hint">Tap eye icon to restore controls</string>
+
+    <!-- AI Providers & Security (Phase 1) -->
+    <string name="settings_ai_providers_entry">AI Providers &amp; Models</string>
+    <string name="settings_ai_providers_summary">Configure Gemini, OpenAI-compatible, Ollama LAN, &amp; task routing</string>
+    <string name="ai_providers_title">AI Providers &amp; Models</string>
+    <string name="ai_providers_subtitle">Multi-provider routing, local endpoints &amp; model discovery</string>
+    <string name="ai_provider_add_title">Add AI Provider</string>
+    <string name="ai_provider_edit_title">Edit AI Provider</string>
+    <string name="ai_provider_category_label">Provider Category</string>
+    <string name="ai_provider_name_label">Display Name</string>
+    <string name="ai_provider_url_label">API Base URL</string>
+    <string name="ai_provider_auth_label">Authentication Method</string>
+    <string name="ai_provider_key_label">API Key</string>
+    <string name="ai_provider_delete_key">Clear Stored Key</string>
+    <string name="ai_provider_model_label">Preferred Model ID</string>
+    <string name="ai_provider_capabilities_label">Supported Capabilities</string>
+    <string name="ai_provider_save">Save Provider</string>
+    <string name="ai_ollama_lan_note">Local Network Note: The computer hosting Ollama must be on the same Wi-Fi/LAN (or configured secure tunnel) with OLLAMA_HOST=0.0.0.0:11434. Use 10.0.2.2:11434 when testing from Android Emulator.</string>
+    <string name="ai_keystore_security_warning">Keys are encrypted locally via Android Keystore (AES-256-GCM) and never logged or exported. Note: client-side keys can still be extracted from a modified or decompiled APK; use Firebase AI Logic / App Check or a backend proxy for production.</string>
+    <string name="ai_task_routing_note">Assign which configured provider and model handles each AI task. Incompatible models are blocked with compatible suggestions.</string>
+    <string name="ai_discovery_disclaimer">Local particle rendering never requires a subscription. Third-party free tiers have strict rate/quota limits and may change at any time; verify current pricing before production use.</string>
+
+    <!-- Living AI Conversation & Live Voice -->
+    <string name="convo_title">Living AI Conversation</string>
+    <string name="convo_subtitle">Real-time voice &amp; text synchronized with the 3D particle organism</string>
+    <string name="convo_start_live">Start Live Voice</string>
+    <string name="convo_stop_live">Stop Voice</string>
+    <string name="convo_mute_mic">Mute Mic</string>
+    <string name="convo_unmute_mic">Unmute Mic</string>
+    <string name="convo_interrupt">Interrupt</string>
+    <string name="convo_clear">Clear Chat</string>
+    <string name="convo_auto_speak">Speak Replies (Living Avatar)</string>
+    <string name="convo_input_hint">Ask NeuroSphere anything…</string>
+
+    <!-- Create 3D & Scene Control -->
+    <string name="create3d_title">3D Creation Studio</string>
+    <string name="create3d_tab_prompt">AI Create</string>
+    <string name="create3d_tab_photo">Photo / Camera</string>
+    <string name="create3d_tab_scene">Scene Control</string>
+    <string name="create3d_prompt_label">Describe any 3D object or organism</string>
+    <string name="create3d_generate">Generate 3D</string>
+    <string name="create3d_save_current">Save to Library</string>
+    <string name="create3d_pick_photo">Choose Photo</string>
+    <string name="create3d_take_photo">Take Photo</string>
+    <string name="create3d_photo_local">Local Instant 3D (Offline • Level 1)</string>
+    <string name="create3d_photo_ai">AI Depth-Assisted 3D (Uploads Photo • Level 2)</string>
+    <string name="create3d_photo_privacy_note">Choose Local Instant 3D to keep photos strictly on-device, or AI Depth-Assisted 3D to send the photo to your configured Vision AI provider for volume &amp; motion profiling.</string>
+    <string name="scene_control_label">Modify scene, colors, motion, or create new 3D</string>
+    <string name="scene_control_apply">Apply</string>
+    <string name="scene_control_clear">Clear Context</string>
+
+    <!-- Creations Library -->
+    <string name="library_title">My 3D Creations</string>
+    <string name="library_subtitle">Saved point clouds, motion profiles &amp; scene snapshots</string>
+    <string name="library_empty">No saved creations yet. Generate a 3D object or snapshot your current scene.</string>
+    <string name="library_open">Open</string>
+    <string name="library_rename">Rename</string>
+    <string name="library_duplicate">Duplicate</string>
+    <string name="library_export_ply">Export .PLY</string>
+    <string name="library_export_json">Export .JSON</string>
+    <string name="library_delete">Delete</string>
+</resources>

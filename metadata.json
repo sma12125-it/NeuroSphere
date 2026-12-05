@@ -1,0 +1,6 @@
+{
+  "name": "NeuroSphere",
+  "description": "Real-time 3D interactive GPU particle visualization engine with morphing shapes, 3D text, touch physics, live audio reactivity, and voice commands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
